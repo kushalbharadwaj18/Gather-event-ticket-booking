@@ -132,10 +132,3 @@ I used GitHub Copilot in VS Code as an AI coding assistant during this assessmen
 AI helped accelerate repetitive implementation and spot validation and lint issues. I remained responsible for checking the business rules, reading the changed code, and deciding which changes belonged in scope. For an interview, I can explain the validation logic, inventory updates, and how the implementation was verified.
 
 The exported conversation history is included unedited at [`prompts/chat.json`](prompts/chat.json).
-
-## Remaining submission items
-
-- Initialize a fresh Git repository and create the requested incremental commits with the required AI co-author trailer. This workspace is not currently a Git repository.
-- Prepare a public repository link or a verified Git bundle after committing the work.
-- Add and run MongoDB-backed API integration tests for end-to-end coverage; the current automated tests are domain tests.
-- Deployment is optional.
